@@ -1,4 +1,4 @@
-s=input("ENTER THE PASSWORD ")
+s=input("ENTER THE PASSWO ")
 l=len(s)
 space=False
 num=False
